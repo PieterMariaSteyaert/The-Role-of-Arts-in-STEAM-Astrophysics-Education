@@ -11,31 +11,9 @@
 - **Purpose:** _(add a one-line purpose under Overview in _project.md)_
 - **State:** development
 - **Deadline:** none set
+- **Snoozed until:** 2026-10-16
 - **Vault folder:** `Projects/academic/steam-astrophysics-article`
 - **Website:** https://pietersteyaert.net/project/steam (suggested)
-
-### Milestones
-
-| Date | Milestone | Done |
-|---|---|---|
-| 2026-11-16 | Send info mail to supervisors from the Outbox (v2, incl. Reviewer 2) |  |
-| 2026-11-16 | Submit major revision to Journal of STEAM Education (DergiPark 1838138) — final deadline (with Claude) | yes |
-| 2026-11-11 | ↳ Send revised version to all co-authors (promised Peter/Katrien/Anja/Jesper "early next week") | yes |
-| 2026-11-13 | ↳ Resend missing attachments 3 + 4 (now: tracked changes PDF + Word) to co-authors — sent 13 Nov 15:48 (with Claude) | yes |
-| 2026-11-16 | ↳ Incorporate co-author feedback and upload revision + response letter to DergiPark — Complete Revision 16 Nov 16:14 TRT, status With Editor | yes |
-| 2026-11-16 | ↳ Upload corrected OSF Analysis files (RQ2, RQ4, RQ5) + README to osf.io/kswm3 — done 16 Nov, v2 of each file, 2024 versions kept (with Claude) | yes |
-| — | ↳ Address Peter's feedback (14 Nov): 'central role' sentence, R1.5 trustworthiness + OSF coding record, Rec. 3 portfolio/performance assessment (with Claude) | yes |
-| — | ↳ R1.1 Fix font break under "The A in STEAM"; all tables + figures to APA style | yes |
-| — | ↳ R1.2 Introduction: critical take on Perignat & Katz-Buonincontro / Braund & Reiss + state astronomy-specific contribution | yes |
-| — | ↳ R1.3 Rewrite query design (initial query → RAKE → second query; 82 → 171 → 11) as a simple linear account | yes |
-| — | ↳ R1.4 Merge Figures 1–3 into a single PRISMA flow diagram with exact numbers | yes |
-| — | ↳ R1.5 Step-by-step coding procedure: theme identification, single-analyst bias handling, category validation | yes |
-| — | ↳ R1.6 Reframe "STEAM risks being perceived as a trivial side project" as implication/concern | yes |
-| — | ↳ R1.7 Make implications specific and actionable (define the "A"; assess artistic + scientific components together) | yes |
-| — | ↳ R1.8 Streamline repeated small-corpus remarks in discussion | yes |
-| — | ↳ Set up Paper Workbench + seed manuscript from thesis §2.1 (J-STEAM template, baseline = submitted text) (with Claude) | yes |
-| — | ↳ Write response-to-reviewers letter (point by point) | yes |
-| — | Await J-STEAM editor decision on revision 1 (status With Editor since 16 Nov 2026) |  |
 
 ### Resources
 
@@ -61,31 +39,9 @@
 - **Purpose:** _(add a one-line purpose under Overview in _project.md)_
 - **State:** development
 - **Deadline:** none set
+- **Snoozed until:** 2026-10-16
 - **Vault folder:** `Projects/academic/steam-astrophysics-article`
 - **Website:** https://pietersteyaert.net/project/steam (suggested)
-
-##### Milestones
-
-| Date | Milestone | Done |
-|---|---|---|
-| 2026-11-16 | Send info mail to supervisors from the Outbox (v2, incl. Reviewer 2) |  |
-| 2026-11-16 | Submit major revision to Journal of STEAM Education (DergiPark 1838138) — final deadline (with Claude) | yes |
-| 2026-11-11 | ↳ Send revised version to all co-authors (promised Peter/Katrien/Anja/Jesper "early next week") | yes |
-| 2026-11-13 | ↳ Resend missing attachments 3 + 4 (now: tracked changes PDF + Word) to co-authors — sent 13 Nov 15:48 (with Claude) | yes |
-| 2026-11-16 | ↳ Incorporate co-author feedback and upload revision + response letter to DergiPark — Complete Revision 16 Nov 16:14 TRT, status With Editor | yes |
-| 2026-11-16 | ↳ Upload corrected OSF Analysis files (RQ2, RQ4, RQ5) + README to osf.io/kswm3 — done 16 Nov, v2 of each file, 2024 versions kept (with Claude) | yes |
-| — | ↳ Address Peter's feedback (14 Nov): 'central role' sentence, R1.5 trustworthiness + OSF coding record, Rec. 3 portfolio/performance assessment (with Claude) | yes |
-| — | ↳ R1.1 Fix font break under "The A in STEAM"; all tables + figures to APA style | yes |
-| — | ↳ R1.2 Introduction: critical take on Perignat & Katz-Buonincontro / Braund & Reiss + state astronomy-specific contribution | yes |
-| — | ↳ R1.3 Rewrite query design (initial query → RAKE → second query; 82 → 171 → 11) as a simple linear account | yes |
-| — | ↳ R1.4 Merge Figures 1–3 into a single PRISMA flow diagram with exact numbers | yes |
-| — | ↳ R1.5 Step-by-step coding procedure: theme identification, single-analyst bias handling, category validation | yes |
-| — | ↳ R1.6 Reframe "STEAM risks being perceived as a trivial side project" as implication/concern | yes |
-| — | ↳ R1.7 Make implications specific and actionable (define the "A"; assess artistic + scientific components together) | yes |
-| — | ↳ R1.8 Streamline repeated small-corpus remarks in discussion | yes |
-| — | ↳ Set up Paper Workbench + seed manuscript from thesis §2.1 (J-STEAM template, baseline = submitted text) (with Claude) | yes |
-| — | ↳ Write response-to-reviewers letter (point by point) | yes |
-| — | Await J-STEAM editor decision on revision 1 (status With Editor since 16 Nov 2026) |  |
 
 ##### Resources
 
@@ -147,15 +103,6 @@
 
 | Date | Decision | Why |
 |---|---|---|
-| 2026-11-10 | Work to final revision deadline 16 Nov 2026 (confirmed by editor Ş. İdil, 6 Nov); revised version goes to all co-authors first, then upload to DergiPark | DergiPark auto-notice said 1 Nov; the editor confirmed 16 Nov by mail and called it a final extension. On 6 Nov Pieter told Peter/Katrien/Anja/Jesper they'd get a new version early this week. |
-| 2026-11-10 | Do the J-STEAM revision in the new Paper Workbench: manuscript at ~/repositories/academic/steam-astrophysics-article/steam-manuscript (own local git repo), seeded from thesis §2.1; the seed commit (7295e8b) is the revision baseline, so the tracked-changes .docx shows every change against the submitted text. Word export uses the J-STEAM template (sablon.docx) and its own styles. | Thesis §2.1 is the embedded article, which was not reworked, so it stands in for the submitted manuscript (the submitted .docx itself was not found on disk). One source gives the Word file for upload, a PDF for co-authors and the marked-up changes the journal expects. |
-| 2026-11-10 | Paper correspondence (journal, editor, reviewers, co-authors) and the response letter live in the manuscript repo under correspondence/, managed in Paper Workbench → Correspondence; letter versions are frozen per stage (draft, sent to co-authors, submitted). | One place, versioned with the text, so every letter version can be traced to the manuscript version and to the mail it answered. |
-| 2026-11-12 | Audit walk-through finished: keep Mars for Paula & Micha; code Barbosa Solar System and Piila Planetarium; leave search queries vs Table 3 as is (queries on OSF); PRISMA named as flow-diagram format, heading "Risk of Bias in the Coding"; APA issue years for references; Salmi quoted verbatim; formatting fixes done without asking | Merged audit of 11 Nov (sidecar/audit-2026-11-11.md), decided with Pieter on 12 Nov |
-| 2026-11-13 | Co-author change files kept dry: Word with word-level tracked changes (no comments), PDF = that file rendered with neutral markup (black underline / grey strikethrough, no margin notes or reasons). Reasons live only in the response letter. | Pieter wants the files to show only the article and the changes; the earlier margin PDF carried explanatory notes, and the Word file marked whole paragraphs, which hid the actual edits. |
-| 2026-11-16 | R1.5: drop "the intermediate coding was not retained". The OSF Analysis CSVs (osf.io/kswm3) are the extraction/coding record (segments + category per article, per RQ); only earlier refinement rounds were not kept. OSF to be updated today to match the revision (corrected CSVs + README of changes); Pieter uploads. | Peter (14 Nov) flagged R1.5 as the weak spot. The OSF check showed the coding record exists and is public, a stronger and more accurate answer, but it predates the revision corrections and must match the paper. |
-| 2026-11-16 | R1.5 framing: validation is answered as trustworthiness (Thomas, 2006, p. 243), not as a statistic. Order: audit trail (public OSF coding tables + per-article coding in Tables 4–5, Figs 2–3), then low- vs high-inference RQs (RQ1 and RQ4 close to the text; RQ2, 3, 5, 6 interpretive), then stability (rereading until no change, confirmed), then co-author debriefing (they went through the per-article coding in meetings; not independent), then limitation: no second coder. Acknowledged peers are not named (they commented on the text only). | Peter: co-author discussion alone is weak and validation was unanswered. These facts were confirmed by Pieter on 16 Nov. |
-| 2026-11-16 | No AI-use statement in the declarations. OSF Analysis files RQ2/RQ4/RQ5 updated to v2 + README (16 Nov) to match the revision. | J-STEAM writing rules and policy do not require an AI statement (checked 16 Nov); Pieter's choice. OSF has to match the letter's claim that the coding tables were updated. |
-| 2026-11-16 | Reviewer 2 had six margin comments in a reviewer file on DergiPark (1838138-REVIEWER-V1-20260209113610.docx), missed since March ("no comments"). Answered as Comments 2.1–2.6 in the letter; manuscript: bridging sentence in Introduction ¶1 + fourth limitation (two search platforms). Uploaded the named full text (the Dec 2025 original was named too). DergiPark rejects pandoc .docx: re-save via headless LibreOffice before upload. | Found while checking DergiPark before Complete Revision on 16 Nov; submitting with "Reviewer 2: no comments" would have ignored a reviewer. |
 
 ### claude/people.md
 
