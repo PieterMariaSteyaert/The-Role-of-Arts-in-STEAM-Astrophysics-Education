@@ -65,6 +65,24 @@
 
 > Written by Claude when a session closes: what was done, what is open, the next step. Newest first.
 
+#### Handoff 2026-12-22 13:34
+
+**22 Dec 2026: final version submitted to J-STEAM (DergiPark 1838138).** Accepted 12 Dec; Pieter clicked "Complete Resubmission" on 22 Dec. Status: *In Production (With Editor)*, due date 1 Jan 2027. The editor plans publication by 31 Dec 2026. DOI 10.55290/steam.1838138.
+
+**Done**
+- Reviewer 1: accepted. Reviewer 2: minor revision, three comments.
+  - RQ5: definition of an artistic element added; the 18 methods split into 8 artistic elements and 10 ways of organising or teaching; Table 6 grouped and retitled; Figure 3 title and note changed (data unchanged); Methods step 7; one sentence that 10 of 11 articles use an artistic element (not CanSat).
+  - Only 11 studies, and moving Table 4 to an appendix: explained in the response, no change.
+- Uploaded: final manuscript (Full Text File V3), response to reviewers, tracked changes. Abstract and keywords on DergiPark updated to match the manuscript.
+- Message sent to the editor in DergiPark.
+- Files: `steam-manuscript/export/dergipark-2026-12-22/`. Response text: `correspondence/letters/response-r2/draft.md`.
+
+**Open**
+- Manuscript changes are not committed in git yet.
+- `sidecar/revisions-baseline.json` still points to the December 2025 version; the tracked changes were built in a copy with 597e49d as baseline.
+- Co-authors have not been told about the final version.
+- Check for proofs and publication around 31 Dec.
+
 #### Handoff 2026-11-16 14:24
 
 **16 Nov 2026: revision 1 submitted to J-STEAM (DergiPark 1838138).** "Complete Revision" at 16:14 TRT; status *With Editor*.
@@ -101,6 +119,7 @@
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-12-22 | RQ5: an element is artistic when it uses a recognised art form or its techniques. Exhibitions, Cultural Context and Speculative count as artistic; Design Thinking counts as a way of teaching. | Reviewer 2 asked whether the review studies art or artistic elements, and how that is decided. The coding is unchanged. |
 
 ### claude/people.md
 
